@@ -52,6 +52,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0063-unique-paths-ii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0084-largest-rectangle-in-histogram) |
+| [0119-pascals-triangle-ii](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -288,6 +289,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0070-climbing-stairs](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0115-distinct-subsequences) |
+| [0119-pascals-triangle-ii](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
