@@ -51,6 +51,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0057-insert-interval](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0119-pascals-triangle-ii/) | Easy |
@@ -266,6 +267,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0295-find-median-from-data-stream) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -344,6 +346,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0015-3sum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0295-find-median-from-data-stream) |
 | [0435-non-overlapping-intervals](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0628-maximum-product-of-three-numbers) |
@@ -705,4 +708,12 @@ As I solve random and targeted problems, this repository acts as a database for 
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0239-sliding-window-maximum) |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
