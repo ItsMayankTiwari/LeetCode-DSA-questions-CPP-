@@ -60,6 +60,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0135-candy](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0135-candy) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0198-house-robber](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0200-number-of-islands) |
 | [0239-sliding-window-maximum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0300-longest-increasing-subsequence) |
@@ -300,6 +301,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | [0124-binary-tree-maximum-path-sum](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0132-palindrome-partitioning-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0198-house-robber](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0312-burst-balloons) |
