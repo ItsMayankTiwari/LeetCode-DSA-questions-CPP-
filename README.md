@@ -241,6 +241,7 @@ As I solve random and targeted problems, this repository acts as a database for 
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0300-longest-increasing-subsequence) |
 | [0778-swim-in-rising-water](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/MayankMT1024/LeetCode-DSA-questions-CPP-/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -718,4 +719,8 @@ As I solve random and targeted problems, this repository acts as a database for 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0075-sort-colors/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/ItsMayankTiwari/LeetCode-DSA-questions-CPP-/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
